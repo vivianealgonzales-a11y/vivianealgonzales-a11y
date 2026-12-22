@@ -24,7 +24,7 @@ Uso **Python, aprendizado de máquina e dados de satélite e de reanálise** par
 
 ## Contato
 
-[LinkedIn](https://linkedin.com/in/vivianegonzales) · [Currículo Lattes](COLE_AQUI_O_LINK_DO_SEU_LATTES)
+[LinkedIn](https://linkedin.com/in/vivianegonzales) · [Currículo Lattes](http://lattes.cnpq.br/6448301395248694)
 
 ---
 _English:_ Environmental Engineering student at UNESP (Brazil). Co-author in Remote Sensing Letters (2026). Undergraduate thesis in progress: machine-learning mining of extreme precipitation events in ERA5 reanalysis.
