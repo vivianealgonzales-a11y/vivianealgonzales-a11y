@@ -14,6 +14,7 @@ Uso **Python, aprendizado de máquina e dados de satélite e de reanálise** par
 |---|---|---|
 | **Extremos de precipitação no ERA5** (TCC, em desenvolvimento) | Pipeline que extrai eventos extremos de chuva no estado de São Paulo, detecta anomalias e agrupa perfis de eventos, cruzando-os com registros de impacto (CEMADEN, Defesa Civil, Atlas Brasileiro de Desastres Naturais) para gerar um catálogo de referência | Python, xarray, pandas, scikit-learn (Isolation Forest, clustering), CDS-API |
 | [mapas-ambientais-sjc](https://github.com/vivianealgonzales-a11y/mapas-ambientais-sjc) | Páginas interativas sobre ar, ruído e acessibilidade em bairros de São José dos Campos | HTML, CSS, JavaScript, mapas |
+| [claude-club-ita](https://github.com/vivianealgonzales-a11y/claude-club-ita) | Participação no Claude Club do ITA (2026): jogo de luta 2D no navegador criado com o Claude Code e lições sobre programar com IA generativa | Claude Code, JavaScript, Canvas 2D |
 
 ## Ferramentas
 
