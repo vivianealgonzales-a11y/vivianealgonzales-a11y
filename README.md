@@ -17,10 +17,10 @@ Uso **Python, aprendizado de máquina e dados de satélite e de reanálise** par
 
 ## Ferramentas
 
-**Programação e dados:** Python (pandas, NumPy, xarray, scikit-learn), SQL, MATLAB, C++
-**Geo e sensoriamento remoto:** QGIS, ArcGIS, VIIRS, Sentinel-2, Landsat, reanálise ERA5
-**Métodos:** detecção de anomalias, agrupamento, PCA, modelagem e simulação
-**Idiomas:** português (nativo), inglês (C1), espanhol (C1), francês (A2)
+- **Programação e dados:** Python (pandas, NumPy, xarray, scikit-learn), SQL, MATLAB, C++
+- **Geo e sensoriamento remoto:** QGIS, ArcGIS, VIIRS, Sentinel-2, Landsat, reanálise ERA5
+- **Métodos:** detecção de anomalias, agrupamento, PCA, modelagem e simulação
+- **Idiomas:** português (nativo), inglês (C1), espanhol (C1), francês (A2)
 
 ## Contato
 
